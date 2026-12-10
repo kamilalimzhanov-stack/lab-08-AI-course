@@ -1,0 +1,15 @@
+shoplearn/__init__.py
+shoplearn/learners.py
+shoplearn/agent.py
+shoplearn/checkpoint.py
+shoplearn/cli.py
+shoplearn/__main__.py
+conftest.py
+tests/test_learners.py
+tests/test_training.py
+tests/test_checkpoint.py
+tests/test_cli.py
+pyproject.toml
+requirements.txt
+requirements-dev.txt
+.github/workflows/ci.yml
